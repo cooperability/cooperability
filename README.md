@@ -50,14 +50,14 @@
 ![Windows](https://custom-icon-badges.demolab.com/badge/Windows-0078D6?logo=windows11&logoColor=white)
 
 ---
-[![GitHub Streak](https://streak-stats.demolab.com?user=cooperability&theme=gotham&exclude_days=Sun%2CSat)](https://git.io/streak-stats)
+<!-- [![GitHub Streak](https://streak-stats.demolab.com?user=cooperability&theme=gotham&exclude_days=Sun%2CSat)](https://git.io/streak-stats)
 [![Top Languages](https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=cooperability&langs_count=8&layout=compact&theme=gotham&hide=Jupyter%20Notebook)](https://github.com/anuraghazra/github-readme-stats)
 
-<!-- Skill Icons & Resources used-->
-<!-- https://shields.io/ -->
-<!-- ![Stars](https://img.shields.io/github/stars/cooperability?style=social) -->
-<!-- ![Followers](https://img.shields.io/github/followers/cooperability?style=social) -->
+Skill Icons & Resources used
+https://shields.io/
+![Stars](https://img.shields.io/github/stars/cooperability?style=social)
+![Followers](https://img.shields.io/github/followers/cooperability?style=social)
 
-<!-- Theme Docs for stat cards -->
-<!-- https://github.com/DenverCoder1/github-readme-streak-stats/blob/main/docs/themes.md -->
-<!-- https://github.com/anuraghazra/github-readme-stats/blob/master/themes/README.md -->
+Theme Docs for stat cards
+https://github.com/DenverCoder1/github-readme-streak-stats/blob/main/docs/themes.md
+https://github.com/anuraghazra/github-readme-stats/blob/master/themes/README.md -->
